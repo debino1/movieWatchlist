@@ -24,7 +24,7 @@ A simple web app to search for movies and manage your personal watchlist using t
 ## Screenshots
 
 <a href="watchlist.png">
-    <img src="watchlist.png" alt="Movie watchlist screenshot" width="350"/>
+    <img src="images/watchlist.png" alt="Movie watchlist screenshot" width="350"/>
 </a>
 
 ## What I Learned
