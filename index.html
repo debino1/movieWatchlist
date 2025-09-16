@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+       <!-- Font Awesome CDN -->
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+       <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="heading">
+                <h1>Find your film</h1>
+                <a href="watchlist.html">My Watchlist</a>
+            </div>
+                <form>
+                    <img class="search-icon" src="images/search.svg" alt="magnifying glass icon">
+                    <input type="search" 
+                    id="site-search" 
+                    name="search" 
+                    placeholder="Search for a movie" 
+                    aria-label="Search the site" />
+                    <button id="search-button">Search</button>
+                </form>
+        </header>
+        <main id="movie-container">
+            <!-- Movie results will be displayed here -->
+             <div class="no-data">  
+                <img src="images/movie.svg" alt="movie film icon">
+                <p>Start exploring</p>
+             </div>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
