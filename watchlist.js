@@ -4,8 +4,8 @@ let watchlist = JSON.parse(localStorage.getItem("watchlist")) || [];
 if (watchlist.length === 0) {
   watchlistContainer.innerHTML = `
         <div class="no-data">
-            <img src="images/movie.svg" alt="movie film icon">
-            <p>Your watchlist is empty.</p>
+            <p>Your watchlist is looking a little empty</p>
+                <a href="index.html"><img src="images/add.svg" alt="movie film icon"> Let's add some movies!</a>
         </div>
     `;
 } else {
